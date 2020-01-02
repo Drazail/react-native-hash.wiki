@@ -8,9 +8,9 @@ The [Open Source Guides](https://opensource.guide/) website has a collection of 
 * [Building Welcoming Communities](https://opensource.guide/building-community/)
 
 
-### [Code of Conduct](https://github.com/Drazail/react-native-hash/wiki/Code-of-Conduct)
+## Code of Conduct
 
-As a reminder, all contributors are expected to adhere to the [Code of Conduct](https://github.com/Drazail/react-native-hash/blob/master/CODE_OF_CONDUCT.md).
+As a reminder, all contributors are expected to adhere to the [Code of Conduct](https://github.com/Drazail/react-native-hash/wiki/Code-of-Conduct).
 
 ## Ways to Contribute
 
