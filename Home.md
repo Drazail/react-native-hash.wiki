@@ -10,10 +10,7 @@ we had to store  big chunks of data on the JS side ( usually after sending them 
 
 so we had to run these operations on the native side ( using multiple threads at times) to eliminate any blocking of the UI thread, this is were this library came to play.
 
-* getting started
-* interfaces
-* usage
-* examples
+* documentation
 * to do
 * contribution guide
 * code of conduct
