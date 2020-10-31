@@ -1,1 +1,1 @@
-coming soon
+[App.js](https://github.com/Drazail/react-native-hash/blob/master/example/App.js)
