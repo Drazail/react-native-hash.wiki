@@ -3,7 +3,7 @@
 **[Documentation](https://github.com/Drazail/react-native-hash/wiki/Documentation)**
 #
 * [Getting Starter](https://github.com/Drazail/react-native-hash/wiki/Getting-Started)
-* [Interfaces](https://github.com/Drazail/react-native-hash/wiki/Interfaces)
+* [Constants](https://github.com/Drazail/react-native-hash/wiki/Interfaces)
 * [Usage Guide](https://github.com/Drazail/react-native-hash/wiki/Usage-Guide)
 * [Examples](https://github.com/Drazail/react-native-hash/wiki/Examples)
 #
